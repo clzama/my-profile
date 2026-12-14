@@ -16,3 +16,21 @@ resetBtn.addEventListener("click", () => {
     count = 0;
     message.textContent = 'คุณได้รีเซ็ตจำนวนการกดปุ่มแล้ว';
 });
+
+const fruits = ["ส้ม","มะม่วง", "กล้วย"];
+
+for (const fruit of fruits) {
+    console.log(fruit);
+}
+
+const likes = ["มายคราฟโปเกม่อน", "ชาไทย", "แจฮยอน", "เนื้อย่าง"];
+
+const ui = document.querySelector("#likeList");
+
+const li = document.createElement("li");
+
+for (const item of likes) {
+    const li = document.createElement("li");
+    li.textContent = item;
+    ui.appendChild(li);
+}
