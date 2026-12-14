@@ -1,11 +1,18 @@
 const btn = document.querySelector("#helloBtn");
 const message = document.querySelector("#message");
+const resetBtn = document.querySelector("#resetBtn");
+
 let count = 0;
 
 btn.addEventListener("click", () => {
     count = count + 1;
-    message.textContent = `สวัสดี! คุณได้กดปุ่มนี้ ${count} ครั้งแล้ว`;
-    if (count === 10) {
-        message.textContent = `สวัสดี! ยินดีด้วย คุณได้กดปุ่มนี้ ${count} ครั้งแล้ว`;
+    message.textContent = `คุณได้กดปุ่ม ${count} ครั้ง`;
+    if (count >= 10) {
+        message.textContent = `ขอแสดงความยินดี คุณได้กดปุ่ม ${count} ครั้งแล้ว!`;
     }
+});
+
+resetBtn.addEventListener("click", () => {
+    count = 0;
+    message.textContent = 'คุณได้รีเซ็ตจำนวนการกดปุ่มแล้ว';
 });

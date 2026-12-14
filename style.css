@@ -21,6 +21,7 @@ ul {
     display: flex;
     gap: 10px;
     justify-content: center;
+    flex-wrap: wrap; 
 }
 
 img {
@@ -49,4 +50,14 @@ li {
     color: white;
     padding: 10px 20px;      /* บนล่าง ซ้ายขวา */
     border-radius: 5px;    /* มุมมน */
+}
+
+button {
+    padding: 10px 20px;
+    background-color: rgb(104, 104, 104);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
 }
