@@ -5,6 +5,7 @@ body {
     color: rgb(104, 104, 104);
     max-width: 600px;
     margin: 0 auto;
+    align-items: center;
 }
 
 h1 {
@@ -60,4 +61,11 @@ button {
     border-radius: 5px;
     cursor: pointer;
     transition: 0.3s;
+}
+
+#likeInput {
+    padding: 10px 20px;
+    border: 1px solid rgb(104, 104, 104);
+    border-radius: 5px;
+    display: inline-block;
 }
